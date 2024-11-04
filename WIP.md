@@ -1,0 +1,43 @@
+
+### What my program already does
+
+- [x] Sends a thread x philo (argv[1])
+
+- [X] Mutex protects forks, and terminal
+
+- [x] Clears, exits and destroys mutex correctly
+
+- [X] Program stops when either all finished eating or when a philosopher dies
+      
+- [x] Program inmediatly stops and doesnt have more than 10ms between death and printing
+
+
+
+### To do:
+
+- [ ] ONE PHILO CASE
+
+- [ ] Philos dont die with LazyTester
+
+- [ ] Check leaks
+
+- [ ] Check that with nb of times each philo must eat parameter the program works correctly
+
+     *-> looks like they eat for longer time while waiting for another philosopher to finish*
+
+- [ ] Cheak this cases
+
+     ``1 800 200 200``   -> dies
+
+     ``5 800 200 200 ``  -> lives
+
+     ``5 800 200 200 7`` -> lives and stops after they eat 7 times each   
+
+     ``4 410 200 200``   -> lives 
+
+     ``4 310 200 100``   -> dies 
+- [ ] More extreme cases
+
+     ``3 310 103 103``    -> lives
+ 
+     ``3 310 104 104``    -> dies 
