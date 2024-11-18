@@ -11,19 +11,18 @@
       
 - [x] Program inmediatly stops and doesnt have more than 10ms between death and printing
 
+- [x] ONE PHILO CASE
 
+     *-> I must repair the philo program so it doesnt get stuck trying to get a fork that doesnt exist*
+
+- [x] Check that with nb of times each philo must eat parameter the program works correctly
+
+     *-> looks like they eat for longer time while waiting for another philosopher to finish but just the last time before they finish*
+     *-> one philo eats nb_times + 1 until program realizes it must end*
 
 ### To do
 
-- [ ] ONE PHILO CASE
-
-- [ ] Philos dont die with LazyTester
-
-- [ ] Check leaks
-
-- [ ] Check that with nb of times each philo must eat parameter the program works correctly
-
-     *-> looks like they eat for longer time while waiting for another philosopher to finish*
+- [ ] Threads must drop their forks if its impossible to get the other one
 
 - [ ] Cheak this cases
 
@@ -41,3 +40,12 @@
      ``3 310 103 103``    -> lives
  
      ``3 310 104 104``    -> dies 
+
+
+
+
+
+- [ ] Philos dont die with LazyTester
+
+- [ ] Check leaks
+
