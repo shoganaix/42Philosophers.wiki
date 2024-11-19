@@ -22,8 +22,6 @@
 
 ### To do
 
-- [ ] Threads must drop their forks if its impossible to get the other one
-
 - [ ] Cheak this cases
 
      ``1 800 200 200``   -> dies
@@ -32,20 +30,21 @@
 
      ``5 800 200 200 7`` -> lives and stops after they eat 7 times each   
 
-     ``4 410 200 200``   -> lives 
+     ``4 410 200 200``   -> lives (not every ex passes this, but they live till 6000 ms)
 
-     ``4 310 200 100``   -> dies 
-- [ ] More extreme cases
+     ``4 310 200 100``   -> dies
 
-     ``3 310 103 103``    -> lives
+- [ ] Check leaks
+
+- [ ] Norminette
+
+
+- [ ] More extreme cases (OPTIONAL)
+
+     ``3 310 103 103``    -> lives (not every ex passes this)
  
      ``3 310 104 104``    -> dies 
 
+- [ ] Philos dont die with LazyTester (OPTIONAL)
 
-
-
-
-- [ ] Philos dont die with LazyTester
-
-- [ ] Check leaks
 
