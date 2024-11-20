@@ -20,9 +20,7 @@
      *-> looks like they eat for longer time while waiting for another philosopher to finish but just the last time before they finish*
      *-> one philo eats nb_times + 1 until program realizes it must end*
 
-### To do
-
-- [ ] Cheak this cases
+- [x] Cheak this cases
 
      ``1 800 200 200``   -> dies
 
@@ -34,7 +32,11 @@
 
      ``4 310 200 100``   -> dies
 
-- [ ] Check leaks
+- [x] Check leaks
+
+### To do
+
+- [ ] Check how the death of a philosopher is verified and if there is a mutex to prevent a philosopher from dying and starting eating at the same time.
 
 - [ ] Norminette
 
