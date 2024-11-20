@@ -34,9 +34,9 @@
 
 - [x] Check leaks
 
-### To do
+- [x] Check how the death of a philosopher is verified (check_death) and if there is a mutex (mutex_lockmeal) to prevent a philosopher from dying and starting eating at the same time.
 
-- [ ] Check how the death of a philosopher is verified and if there is a mutex to prevent a philosopher from dying and starting eating at the same time.
+### To do
 
 - [ ] Norminette
 
