@@ -50,6 +50,6 @@
 
 - [ ] Cases that must pass (OPTIONAL)
 
-     `` 3 310 100 100`` - > lives 
+     `` 3 310 100 100``   -> lives 
 
 
