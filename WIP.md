@@ -36,10 +36,11 @@
 
 - [x] Check how the death of a philosopher is verified (check_death) and if there is a mutex (mutex_lockmeal) to prevent a philosopher from dying and starting eating at the same time.
 
+- [x] LazyTester OK
+
+- [x] Norminette
+
 ### To do
-
-- [ ] Norminette
-
 
 - [ ] More extreme cases (OPTIONAL)
 
@@ -47,6 +48,7 @@
  
      ``3 310 104 104``    -> dies 
 
-- [ ] Philos dont die with LazyTester (OPTIONAL)
+- [ ] Cases that must pass (OPTIONAL)
+     `` 3 310 100 100`` - > lives 
 
 
