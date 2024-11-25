@@ -38,6 +38,8 @@
 
 - [x] LazyTester OK
 
+- [x] No Data Traces
+
 - [x] Norminette
 
 ### To do
